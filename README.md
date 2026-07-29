@@ -12,6 +12,8 @@ This repository aims to collect them all in one place.
 
 🔥 [AI Free Forever](https://aifreeforever.com/)
 
+🔥 [GPT Image 2](https://gptimage2.asia/) — AI image generator/editor for marketing visuals and creative assets
+
 🔥 [Locally Uncensored](https://locallyuncensored.com/)
 
 ---
